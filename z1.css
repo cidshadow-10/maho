@@ -1,0 +1,33 @@
+h1{
+  color: blueviolet;
+}
+p{
+  width: 100%;
+  background: gray;
+  padding: 10px;
+  position: relative;
+}
+p::first-letter{
+  color: green;
+}
+p::after{
+  content: "";
+  height: 100%;
+  width: 5px;
+  background: green;
+  position: absolute;
+  left: 0%;
+  bottom: 0%;
+}
+div{
+  color:blue;
+}
+.img{
+  width: 200px;
+  height: 500px;
+}
+.text:focus{
+  outline: none;
+  border: 2px green solid;
+}
+

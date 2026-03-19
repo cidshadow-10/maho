@@ -1,0 +1,4 @@
+.text:focus{
+  outline:none;
+  border:2px greenyellow solid;
+}
